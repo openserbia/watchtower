@@ -1,0 +1,21 @@
+# Moves the pinned Go to the newest patch release openserbia/go-flake
+# mirrors, once a day, after go-flake's 06:00 UTC refresh. The reusable
+# workflow regenerates the devbox locks, runs the tests and pushes to main.
+# A failure opens an issue labelled go-bump.
+name: Bump Go
+
+on:
+  schedule:
+    - cron: "55 7 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  bump:
+    permissions:
+      contents: write
+      issues: write
+      actions: write
+    uses: openserbia/go-flake/.github/workflows/bump-go.yml@7bbf80a7b260dee452335fa5bf16ea28d708b93a # main
