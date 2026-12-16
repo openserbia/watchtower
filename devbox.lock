@@ -225,9 +225,9 @@
       "last_modified": "2026-10-16T02:15:57Z",
       "resolved": "github:NixOS/nixpkgs/f20cd90e28fe0403873f473b29e42662cd86e8c4?lastModified=1792116957&narHash=sha256-EjZqHKObBfIOeHZnMRVV87HB3pPq%2FWBkmRJWyFxmZu8%3D"
     },
-    "github:openserbia/go-flake#go_1_27_4": {
-      "last_modified": "2026-11-11T08:46:08Z",
-      "resolved": "github:openserbia/go-flake/9e8f1558cbc7f655ce905d4ccc9156db8d112ad4?lastModified=1794386768&narHash=sha256-p%2B5sGl61cf2X%2BtXSUuos4GvUzCZRgd%2Fy64nPjkBCUxM%3D#go_1_27_4"
+    "github:openserbia/go-flake#go_1_27_5": {
+      "last_modified": "2026-12-15T00:44:17Z",
+      "resolved": "github:openserbia/go-flake/2dd8fd9368a093bca35c34394bf9d3b4eb131129?lastModified=1797295457&narHash=sha256-ACht5wtp5u438CqEjPAA64f2tuz0j8uR2eOxHekRNqU%3D#go_1_27_5"
     },
     "github:openserbia/go-flake#gofumpt_0_11_0": {
       "last_modified": "2026-08-20T17:28:17Z",
